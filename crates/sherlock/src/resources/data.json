@@ -93,13 +93,6 @@
     "urlMain": "https://allmylinks.com/",
     "username_claimed": "blue"
   },
-  "AniWorld": {
-    "errorMsg": "Dieses Profil ist nicht verf\u00fcgbar",
-    "errorType": "message",
-    "url": "https://aniworld.to/user/profil/{}",
-    "urlMain": "https://aniworld.to/",
-    "username_claimed": "blue"
-  },
   "Anilist": {
     "errorType": "status_code",
     "regexCheck": "^[A-Za-z0-9]{2,20}$",
@@ -128,6 +121,13 @@
     "url": "https://developer.apple.com/forums/profile/{}",
     "urlMain": "https://developer.apple.com",
     "username_claimed": "lio24d"
+  },
+  "Apple Discussions": {
+    "errorMsg": "Looking for something in Apple Support Communities?",
+    "errorType": "message",
+    "url": "https://discussions.apple.com/profile/{}",
+    "urlMain": "https://discussions.apple.com",
+    "username_claimed": "jason"
   },
   "Archive of Our Own": {
     "errorType": "status_code",
@@ -281,6 +281,13 @@
     "url": "https://blitztactics.com/{}",
     "urlMain": "https://blitztactics.com/",
     "username_claimed": "Lance5500"
+  },
+  "Blogger": {
+    "errorType": "status_code",
+    "regexCheck": "^[a-zA-Z][a-zA-Z0-9_-]*$",
+    "url": "https://{}.blogspot.com",
+    "urlMain": "https://www.blogger.com/",
+    "username_claimed": "blue"
   },
   "Bluesky": {
     "errorType": "status_code",
@@ -666,6 +673,13 @@
     "urlMain": "https://dev.to/",
     "username_claimed": "blue"
   },
+  "DMOJ": {
+    "errorMsg": "No such user",
+    "errorType": "message",
+    "url": "https://dmoj.ca/user/{}",
+    "urlMain": "https://dmoj.ca/",
+    "username_claimed": "junferno"
+  },
   "DailyMotion": {
     "errorType": "status_code",
     "url": "https://www.dailymotion.com/{}",
@@ -919,13 +933,6 @@
     "urlMain": "https://gitlab.gnome.org/",
     "username_claimed": "adam"
   },
-  "GaiaOnline": {
-    "errorMsg": "No user ID specified or user does not exist",
-    "errorType": "message",
-    "url": "https://www.gaiaonline.com/profiles/{}",
-    "urlMain": "https://www.gaiaonline.com/",
-    "username_claimed": "adam"
-  },
   "GameFAQs": {
     "errorType": "status_code",
     "url": "https://gamefaqs.gamespot.com/community/{}",
@@ -983,6 +990,13 @@
     "url": "https://giphy.com/{}",
     "urlMain": "https://giphy.com/",
     "username_claimed": "red"
+  },
+  "GitBook": {
+    "errorType": "status_code",
+    "regexCheck": "^[\\w@-]+?$",
+    "url": "https://{}.gitbook.io/",
+    "urlMain": "https://gitbook.com/",
+    "username_claimed": "gitbook"
   },
   "GitHub": {
     "errorType": "status_code",
@@ -1142,6 +1156,13 @@
     "url": "https://www.heavy-r.com/user/{}",
     "urlMain": "https://www.heavy-r.com/",
     "username_claimed": "kilroy222"
+  },
+  "Hive Blog": {
+    "errorMsg": "<title>User Not Found - Hive</title>",
+    "errorType": "message",
+    "url": "https://hive.blog/@{}",
+    "urlMain": "https://hive.blog/",
+    "username_claimed": "mango-juice"
   },
   "Holopin": {
     "errorMsg": "true",
@@ -1317,13 +1338,6 @@
     "urlMain": "https://discourse.joplinapp.org/",
     "username_claimed": "laurent"
   },
-  "Jupyter Community Forum": {
-    "errorMsg": "Oops! That page doesn\u2019t exist or is private.",
-    "errorType": "message",
-    "url": "https://discourse.jupyter.org/u/{}/summary",
-    "urlMain": "https://discourse.jupyter.org",
-    "username_claimed": "choldgraf"
-  },
   "Kaggle": {
     "errorType": "status_code",
     "url": "https://www.kaggle.com/{}",
@@ -1409,6 +1423,13 @@
     "url": "https://www.lesswrong.com/users/{}",
     "urlMain": "https://www.lesswrong.com/",
     "username_claimed": "habryka"
+  },
+  "Letterboxd": {
+    "errorMsg": "Sorry, we can\u2019t find the page you\u2019ve requested.",
+    "errorType": "message",
+    "url": "https://letterboxd.com/{}",
+    "urlMain": "https://letterboxd.com/",
+    "username_claimed": "blue"
   },
   "LibraryThing": {
     "errorMsg": "<p>Error: This user doesn't exist</p>",
@@ -1537,14 +1558,6 @@
     "urlProbe": "https://api.monkeytype.com/users/{}/profile",
     "username_claimed": "Lost_Arrow"
   },
-  "Motherless": {
-    "errorMsg": "no longer a member",
-    "errorType": "message",
-    "isNSFW": true,
-    "url": "https://motherless.com/m/{}",
-    "urlMain": "https://motherless.com/",
-    "username_claimed": "hacker"
-  },
   "Motorradfrage": {
     "errorType": "status_code",
     "url": "https://www.motorradfrage.net/nutzer/{}",
@@ -1604,17 +1617,18 @@
     "urlMain": "https://nationstates.net",
     "username_claimed": "the_holy_principality_of_saint_mark"
   },
+  "NationStates Region": {
+    "errorMsg": "does not exist.",
+    "errorType": "message",
+    "url": "https://nationstates.net/region={}",
+    "urlMain": "https://nationstates.net",
+    "username_claimed": "the_west_pacific"
+  },
   "Naver": {
     "errorType": "status_code",
     "url": "https://blog.naver.com/{}",
     "urlMain": "https://naver.com",
     "username_claimed": "blue"
-  },
-  "Needrom": {
-    "errorType": "status_code",
-    "url": "https://www.needrom.com/author/{}/",
-    "urlMain": "https://www.needrom.com/",
-    "username_claimed": "needrom"
   },
   "Newgrounds": {
     "errorType": "status_code",
@@ -1682,6 +1696,13 @@
     "url": "https://observablehq.com/@{}",
     "urlMain": "https://observablehq.com/",
     "username_claimed": "mbostock"
+  },
+  "Odysee": {
+    "errorMsg": "<link rel=\"canonical\" content=\"odysee.com\"/>",
+    "errorType": "message",
+    "url": "https://odysee.com/@{}",
+    "urlMain": "https://odysee.com/",
+    "username_claimed": "Odysee"
   },
   "Open Collective": {
     "errorType": "status_code",
@@ -1818,6 +1839,14 @@
     "urlMain": "https://www.pinterest.com/",
     "urlProbe": "https://www.pinterest.com/oembed.json?url=https://www.pinterest.com/{}/",
     "username_claimed": "blue"
+  },
+  "Platzi": {
+    "errorCode": 404,
+    "errorType": "status_code",
+    "request_method": "GET",
+    "url": "https://platzi.com/p/{}/",
+    "urlMain": "https://platzi.com/",
+    "username_claimed": "freddier"
   },
   "PlayStore": {
     "errorType": "status_code",
@@ -2007,6 +2036,13 @@
     "urlMain": "https://www.researchgate.net/",
     "username_claimed": "John_Smith"
   },
+  "ReverbNation": {
+    "errorMsg": "Sorry, we couldn't find that page",
+    "errorType": "message",
+    "url": "https://www.reverbnation.com/{}",
+    "urlMain": "https://www.reverbnation.com/",
+    "username_claimed": "blue"
+  },
   "Roblox": {
     "errorType": "status_code",
     "url": "https://www.roblox.com/user.aspx?username={}",
@@ -2106,6 +2142,13 @@
     "urlMain": "https://www.shitpostbot.com/",
     "username_claimed": "blue"
   },
+  "Signal": {
+    "errorMsg": "Oops! That page doesn\u2019t exist or is private.",
+    "errorType": "message",
+    "url": "https://community.signalusers.org/u/{}",
+    "urlMain": "https://community.signalusers.org",
+    "username_claimed": "jlund"
+  },
   "Sketchfab": {
     "errorType": "status_code",
     "url": "https://sketchfab.com/{}",
@@ -2181,13 +2224,6 @@
     "urlMain": "https://sourceforge.net/",
     "username_claimed": "blue"
   },
-  "SoylentNews": {
-    "errorMsg": "The user you requested does not exist, no matter how much you wish this might be the case.",
-    "errorType": "message",
-    "url": "https://soylentnews.org/~{}",
-    "urlMain": "https://soylentnews.org",
-    "username_claimed": "adam"
-  },
   "SpaceHey": {
     "errorMsg": "Not Found (Error 404) | SpaceHey",
     "errorType": "message",
@@ -2242,6 +2278,12 @@
     "errorType": "status_code",
     "url": "https://www.sports.ru/profile/{}/",
     "urlMain": "https://www.sports.ru/",
+    "username_claimed": "blue"
+  },
+  "Spotify": {
+    "errorType": "status_code",
+    "url": "https://open.spotify.com/user/{}",
+    "urlMain": "https://open.spotify.com/",
     "username_claimed": "blue"
   },
   "Star Citizen": {
@@ -2348,6 +2390,12 @@
     "url": "https://themeforest.net/user/{}",
     "urlMain": "https://themeforest.net/",
     "username_claimed": "user"
+  },
+  "Tiendanube": {
+    "errorType": "status_code",
+    "url": "https://{}.mitiendanube.com/",
+    "urlMain": "https://www.tiendanube.com/",
+    "username_claimed": "blue"
   },
   "TikTok": {
     "errorMsg": [
@@ -2541,14 +2589,6 @@
     "urlProbe": "https://test1.venmo.com/u/{}",
     "username_claimed": "jenny"
   },
-  "Vero": {
-    "errorMsg": "Not Found",
-    "errorType": "message",
-    "request_method": "GET",
-    "url": "https://vero.co/{}",
-    "urlMain": "https://vero.co/",
-    "username_claimed": "blue"
-  },
   "Vimeo": {
     "errorType": "status_code",
     "url": "https://vimeo.com/{}",
@@ -2609,6 +2649,13 @@
     "url": "https://{}.webnode.cz/",
     "urlMain": "https://www.webnode.cz/",
     "username_claimed": "radkabalcarova"
+  },
+  "Weblate": {
+    "errorType": "status_code",
+    "regexCheck": "^[a-zA-Z0-9@._-]{1,150}$",
+    "url": "https://hosted.weblate.org/user/{}/",
+    "urlMain": "https://hosted.weblate.org/",
+    "username_claimed": "adam"
   },
   "Weebly": {
     "errorType": "status_code",
@@ -2798,12 +2845,6 @@
     "urlMain": "http://dating.ru",
     "username_claimed": "blue"
   },
-  "dcinside": {
-    "errorType": "status_code",
-    "url": "https://gallog.dcinside.com/{}",
-    "urlMain": "https://www.dcinside.com/",
-    "username_claimed": "anrbrb"
-  },
   "devRant": {
     "errorType": "response_url",
     "errorUrl": "https://devrant.com/",
@@ -2835,12 +2876,6 @@
     "url": "https://www.exophase.com/user/{}/",
     "urlMain": "https://www.exophase.com/",
     "username_claimed": "blue"
-  },
-  "fixya": {
-    "errorType": "status_code",
-    "url": "https://www.fixya.com/users/{}",
-    "urlMain": "https://www.fixya.com",
-    "username_claimed": "adam"
   },
   "fl": {
     "errorType": "status_code",
@@ -3174,6 +3209,12 @@
     "url": "https://www.toster.ru/user/{}/answers",
     "urlMain": "https://www.toster.ru/",
     "username_claimed": "adam"
+  },
+  "tumblr": {
+    "errorType": "status_code",
+    "url": "https://{}.tumblr.com/",
+    "urlMain": "https://www.tumblr.com/",
+    "username_claimed": "goku"
   },
   "uid": {
     "errorType": "status_code",
